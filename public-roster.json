@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:19:41.007Z",
+  "updatedAt": "2026-12-23T13:28:48.648Z",
   "people": [
     {
       "id": "p02",
@@ -47,6 +47,13 @@
       "id": "u_1798028561240",
       "name": "三木谷浩史",
       "birthday": "19650311",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798032388360",
+      "name": "滝川クリスタル",
+      "birthday": "19771001",
       "isDefault": false,
       "isShared": true
     }
