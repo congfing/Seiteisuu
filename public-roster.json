@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:17:02.412Z",
+  "updatedAt": "2026-12-23T12:17:34.717Z",
   "people": [
     {
       "id": "p02",
@@ -26,13 +26,6 @@
       "id": "p09",
       "name": "谷本",
       "birthday": "19871224",
-      "isDefault": true,
-      "isShared": true
-    },
-    {
-      "id": "p17",
-      "name": "南",
-      "birthday": "19880323",
       "isDefault": true,
       "isShared": true
     }
