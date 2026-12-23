@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:17:34.717Z",
+  "updatedAt": "2026-12-23T13:19:41.007Z",
   "people": [
     {
       "id": "p02",
@@ -27,6 +27,27 @@
       "name": "谷本",
       "birthday": "19871224",
       "isDefault": true,
+      "isShared": true
+    },
+    {
+      "id": "p14",
+      "name": "高橋洋一",
+      "birthday": "19550912",
+      "isDefault": true,
+      "isShared": true
+    },
+    {
+      "id": "u_1798031823586",
+      "name": "百田尚樹",
+      "birthday": "19560223",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798028561240",
+      "name": "三木谷浩史",
+      "birthday": "19650311",
+      "isDefault": false,
       "isShared": true
     }
   ]
