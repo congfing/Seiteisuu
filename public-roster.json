@@ -1,5 +1,16 @@
 {
-  "updatedAt": "2026-12-23T22:05:41.016Z",
+  "updatedAt": "2026-12-24T09:25:03.708Z",
+  "customYearsByPerson": {
+    "p02": [
+      2011
+    ]
+  },
+  "periodByPerson": {
+    "u_1798104172589": [
+      2020,
+      2036
+    ]
+  },
   "people": [
     {
       "id": "p02",
@@ -61,6 +72,13 @@
       "id": "u_1798034866967",
       "name": "佐藤さおり",
       "birthday": "19890728",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798104172589",
+      "name": "大谷翔平",
+      "birthday": "19940705",
       "isDefault": false,
       "isShared": true
     }
