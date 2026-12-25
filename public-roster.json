@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:48:20.693Z",
+  "updatedAt": "2026-12-25T00:50:38.083Z",
   "customYearsByPerson": {
     "p02": [
       2011
@@ -25,13 +25,6 @@
       "id": "p08",
       "name": "高市早苗",
       "birthday": "19610307",
-      "isDefault": true,
-      "isShared": true
-    },
-    {
-      "id": "p09",
-      "name": "谷本",
-      "birthday": "19871224",
       "isDefault": true,
       "isShared": true
     },
@@ -74,6 +67,13 @@
       "id": "u_1798104172589",
       "name": "大谷翔平",
       "birthday": "19940705",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798159807855",
+      "name": "谷森裕樹",
+      "birthday": "19871224",
       "isDefault": false,
       "isShared": true
     }
