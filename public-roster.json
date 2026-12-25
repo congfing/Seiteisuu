@@ -1,19 +1,8 @@
 {
-  "updatedAt": "2026-12-25T22:46:33.827Z",
-  "customYearsByPerson": {
-    "p02": [
-      2011
-    ]
-  },
+  "updatedAt": "2026-12-25T22:48:24.462Z",
+  "customYearsByPerson": {},
   "periodByPerson": {},
   "people": [
-    {
-      "id": "p02",
-      "name": "伸一",
-      "birthday": "19551101",
-      "isDefault": true,
-      "isShared": true
-    },
     {
       "id": "p07",
       "name": "渋野日向子",
@@ -74,6 +63,13 @@
       "id": "u_1798159807855",
       "name": "谷森裕樹",
       "birthday": "19871224",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1797977983659",
+      "name": "伸一",
+      "birthday": "19551101",
       "isDefault": false,
       "isShared": true
     }
