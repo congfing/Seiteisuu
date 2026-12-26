@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:17:16.000Z",
+  "updatedAt": "2026-12-26T18:37:33.000Z",
   "customYearsByPerson": {},
   "periodByPerson": {},
   "people": [
@@ -98,6 +98,13 @@
       "id": "u_1798255593859",
       "name": "小渕優子",
       "birthday": "19731211",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798310253435",
+      "name": "立花孝志",
+      "birthday": "19670815",
       "isDefault": false,
       "isShared": true
     }
