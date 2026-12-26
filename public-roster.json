@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:35:59.018Z",
+  "updatedAt": "2026-12-26T08:17:16.000Z",
   "customYearsByPerson": {},
   "periodByPerson": {},
   "people": [
@@ -91,6 +91,13 @@
       "id": "u_1798247538914",
       "name": "有本香",
       "birthday": "19620803",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798255593859",
+      "name": "小渕優子",
+      "birthday": "19731211",
       "isDefault": false,
       "isShared": true
     }
