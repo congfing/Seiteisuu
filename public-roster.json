@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:50:53.327Z",
+  "updatedAt": "2026-12-26T01:35:59.018Z",
   "customYearsByPerson": {},
   "periodByPerson": {},
   "people": [
@@ -70,6 +70,27 @@
       "id": "u_1797977983659",
       "name": "伸一",
       "birthday": "19551101",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798247939538",
+      "name": "小池百合子",
+      "birthday": "19520715",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798247163333",
+      "name": "小野寺まさる",
+      "birthday": "19630810",
+      "isDefault": false,
+      "isShared": true
+    },
+    {
+      "id": "u_1798247538914",
+      "name": "有本香",
+      "birthday": "19620803",
       "isDefault": false,
       "isShared": true
     }
